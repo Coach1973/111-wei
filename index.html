@@ -251,6 +251,7 @@ h3{font-family:var(--serif);font-weight:900;letter-spacing:.04em;line-height:1.3
 .path ol{margin:0;padding-left:1.3em;opacity:.95}
 .path ol li{margin:4px 0}
 .path .btns{margin-top:auto;padding-top:10px}
+.pei-phone{flex-basis:100%;font-size:26px;font-weight:900;letter-spacing:.06em;color:#fff;text-decoration:none}.pei-phone[hidden]{display:none}
 .cheer-out{min-height:1.6em;font-weight:700;color:var(--gold)}
 .al-links{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
 .al-link{display:flex;align-items:center;justify-content:space-between;gap:20px;text-decoration:none;color:#fff;background:rgba(255,255,255,.05);border-radius:18px;padding:24px 28px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);transition:background .2s}
@@ -539,7 +540,7 @@ footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding
         <h3>到場，領一份神秘禮物</h3>
         <p>11/1（日）上午 9 點來關帝殿停車場，我們為東區的南應人準備了驚喜與神秘禮物，內容當天揭曉。</p>
         <ol><li>先到「校友會召集令」留下姓名與電話（30 秒）</li><li>當天到現場，向服務台說「我是南應人」</li><li>領取專屬驚喜，和學姊合照！</li></ol>
-        <div class="btns"><a class="btn btn-ink" href="https://event.bymyway.com/tut/" target="_blank" rel="noopener">先到校友會報到 →</a></div>
+        <div class="btns"><a class="btn btn-ink" href="https://event.bymyway.com/tut/" target="_blank" rel="noopener">先到校友會報到 →</a><button class="btn btn-white" type="button" id="callPei" aria-expanded="false" aria-controls="peiPhone">聯絡校友會召集人 陳佩君</button><a class="pei-phone" id="peiPhone" href="tel:0988004118" hidden>陳佩君 0988-004-118</a></div>
       </article>
       <article class="path far reveal">
         <span class="who">不住東區、在全台各地的校友</span>
@@ -654,5 +655,6 @@ footer .fine{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding
   document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 })();
 </script>
+<script>(function(){var b=document.getElementById('callPei'),p=document.getElementById('peiPhone');if(!b||!p)return;b.addEventListener('click',function(){var o=p.hidden;p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false')})})();</script>
 </body>
 </html>
